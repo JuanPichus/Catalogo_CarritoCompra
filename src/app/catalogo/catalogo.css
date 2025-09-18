@@ -1,0 +1,32 @@
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat;
+    padding: 20px;
+}
+.producto-card {
+    border-bottom: #770000 2px solid;
+    padding: 10px;
+    background-color: #ffd0d0;
+    text-align: center;
+    margin-left: 600px;
+    margin-right: 600px;
+    margin-top: 30px;
+}
+.producto-card h3 {
+    color: #560000;
+    margin-bottom: 10px;
+}
+.producto-card h4 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+.producto-card p {
+    font-weight: bold;
+    color: #440000;
+    font-size: 1.2em;
+}
+h2{
+    text-align: center;
+    color: #000000;
+    margin-top: 20px;
+}

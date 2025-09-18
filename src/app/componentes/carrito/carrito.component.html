@@ -1,0 +1,28 @@
+<h2 class="text-xl font-bold mb-4">Carrito</h2>
+
+<div *ngIf="carrito().length === 0; else listaCarrito">
+  <p>Tu carrito está vacío.</p>
+</div>
+<ng-template #listaCarrito>
+  <ul class="space-y-2">
+    <li *ngFor="let producto of carrito(); trackBy: trackByProductoId" class="p-2 border rounded flex justify-between items-center">
+      <span>{{ producto.nombre }} - {{ producto.precio | currency }}</span>
+      <button
+        class="bg-red-500 text-white px-2 py-1 rounded"
+        (click)="quitar(producto.id)">
+        Quitar
+      </button>
+    </li>
+  </ul>
+
+  <button
+    class="mt-2 bg-blue-500 text-white px-4 py-2 rounded"
+    (click)="vaciar()">
+    Vaciar carrito
+  </button>
+  <button
+    class="mt-2 bg-purple-500 text-white px-4 py-2 rounded"
+    (click)="exportarXML()">
+    Exportar Recibo XML
+  </button>
+</ng-template>
